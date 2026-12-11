@@ -10,4 +10,6 @@ Mini-projet de collaboration Git (Semaine 1).
 ## Commandes de démarrage
 ```bash
 git clone <lien_du_depot>
-cd devops-s1-yahaya-idi
+cd devops-s1-mahaman-laouali-yahaya-idi
+## Statut du projet
+Projet validé et prêt pour la revue de la Semaine 1.
